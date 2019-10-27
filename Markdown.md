@@ -1,0 +1,1 @@
+Markdown is a simple solution for basic coding needs. It covers all you basic needs and gets the job done especially for rough drafts in any type of coding work. Good way for beginners to get the grasp and learn of basic concepts of coding.
