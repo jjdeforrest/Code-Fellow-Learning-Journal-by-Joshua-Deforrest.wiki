@@ -1,1 +1,3 @@
-Created pages on git hub and while linking my journal. Also linked it to vista and to github desktop application.  Remotes in the cloud or git is a repository for teams and groups to be able to work together and exchange information. 
+Created pages on git hub and while linking my journal. Also linked it to vista and to github desktop application.  Remotes in the cloud or git is a repository for teams and groups to be able to work together and exchange information. As projects get bigger and bigger it is more crucial to keep things organized. Also as gthe teams get bigger its more crucial that proper remotes are set up so. Teams can exchange information without having to physically be in contact. 
+
+Also can store data in file systems using snapshots. All together the basics to understand is this is a method for mass information to be shared in a organized way from remote positions. To allow flexibility for teams across the world to work together on.
