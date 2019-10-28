@@ -1,1 +1,1 @@
-Created pages on git hub and while linking my journal. Also linked it to vista and to github desktop application.
+Created pages on git hub and while linking my journal. Also linked it to vista and to github desktop application.  Remotes in the cloud or git is a repository for teams and groups to be able to work together and exchange information. 
