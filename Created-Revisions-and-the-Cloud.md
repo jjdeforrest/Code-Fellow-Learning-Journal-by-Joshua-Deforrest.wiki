@@ -1,0 +1,1 @@
+Created pages on git hub and while linking my journal. Also linked it to vista and to github desktop application.
