@@ -1,0 +1,3 @@
+Css is a great way to add some life to your html page and attract more viewers. Colors can be specify in a few ways for a example RGB, HEX CODE and Predefined color names. Every element is treated like its own box also allows you to manupulate the opacity and alternate. 
+
+You always want to use css to bring life to your website. With the internet growing so is competition to draw users to the website. Anything bland and not eye popping will be left behind amongst the billions of websites being created regularly. So css is one of the many tools that allows you to stay on top of your game.
