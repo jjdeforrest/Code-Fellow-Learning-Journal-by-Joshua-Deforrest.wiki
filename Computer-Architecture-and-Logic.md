@@ -1,0 +1,3 @@
+Computers are the center of civilized society. As society develops more and more information needs to be shared and exchanged. Mass communication for the exchange of ideas. Also safer more secure way to have more commerce allowing the small companies compete with the big ones.
+
+Using binary and slowly over time developing better hardware which used to take up entire warehouses. Now fits in your hands a world of information with more information coming online then any one person are group can comprehend. Its very important to know how all the hardware pieces work together and how they are all equally important. Same as it is important to have a good understand how the organs in the human body works to have a well rounded idea on how to treat issues.
