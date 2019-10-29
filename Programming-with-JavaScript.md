@@ -1,0 +1,3 @@
+Java scripts make programming very user friendly and appealing. They add A element that internet today could not go without. They make the websites not just interactive but very appealing to everyone. Expressions are along the lines of functions and operators are the symbols like = and <. Without these two things nothing would be practical to code to be user friendly.
+
+Functions are a very crucial part of everything. They are what do complex calculations to make everything work. To help think for the user. Also helps lay a foundation to do things automatically stream line the process for users for example like a calculator. 
