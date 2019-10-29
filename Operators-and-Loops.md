@@ -1,0 +1,3 @@
+Operators and Loops are very important to the program. Operators combine mulitple boolean exprssions or values and provide a single boolean output. Logical operators are more simple true or false. Just like a person's subconscious thinking of how to process problems usually revolves around true and false with process of elimination. 
+
+For and while are very important to simplify what would in other words be very long functions. Be able to process multiple functions till you can find the right answer to what you are looking for. It helps cut down on coding and helps speed up the whole process.
